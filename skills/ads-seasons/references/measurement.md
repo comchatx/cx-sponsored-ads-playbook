@@ -14,7 +14,7 @@ Report types and columns: ../ads-review/references/reports.md.
 
 Data Kiosk's week-level `yearOverYear` benchmark compares the same ISO week number a year earlier, and its month-level benchmark the same calendar month. (E15)
 Data Kiosk has no benchmark at day level, so a moving event such as Prime Day lands in different benchmark weeks. (E15)
-Search Query Performance runs on Sunday–Saturday weeks, calendar months or quarters, and a request cannot span periods. (E15)
+Search Query Performance's periods, and that a request covers one, are in the amazon-sp-api skill's references/door.md. (E15)
 
 ## Promotions over time
 

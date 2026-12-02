@@ -31,8 +31,8 @@ const lines = markdown(join(ROOT, "skills")).flatMap((file) =>
     .map((line) => ({ file, line, ids: [...line.matchAll(GROUP)].flatMap((group) => group[1]!.match(ID) ?? []) })),
 );
 
-it("the research holds 333 positions, ten of which left with the split", () => {
-  expect(positions.size).toBe(333);
+it("the research holds 337 positions, ten of which left with the split", () => {
+  expect(positions.size).toBe(337);
   for (const id of MOVED) expect(positions.has(id), id).toBe(true);
 });
 
@@ -49,10 +49,10 @@ it("none of the ten moved positions is cited", () => {
   for (const { file, ids } of lines) for (const id of ids) expect(moved.has(id), `${file}: ${id}`).toBe(false);
 });
 
-it("each of the 323 positions that stay is cited somewhere in the skills", () => {
+it("each of the 327 positions that stay is cited somewhere in the skills", () => {
   const cited = new Set(lines.flatMap(({ ids }) => ids));
   const staying = [...positions].filter((id) => !(MOVED as readonly string[]).includes(id));
-  expect(staying).toHaveLength(323);
+  expect(staying).toHaveLength(327);
   expect(staying.filter((id) => !cited.has(id))).toEqual([]);
 });
 
