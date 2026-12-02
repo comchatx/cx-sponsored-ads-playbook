@@ -1,6 +1,6 @@
 ---
 name: ads-search-terms
-description: "What shoppers' search terms and negatives look like in a seller's sponsored ads: what the search term report and the bulksheet search term tab hold and leave out, how negative keywords and negative product and brand targets work at each level in Sponsored Products, Sponsored Brands and Sponsored Display, where Amazon's own texts disagree, Amazon's own harvest, and how practitioners and research judge a term with clicks and no orders. For reading search terms, harvesting them or adding negatives in a seller's ads."
+description: "What shoppers' search terms and negatives look like in a seller's sponsored ads: what the search term report and the bulksheet search term tab hold and leave out, how negative keywords and negative product and brand targets work at each level in Sponsored Products, Sponsored Brands and Sponsored Display, where Amazon's own texts disagree, Amazon's own harvest, how practitioners and research judge a term with clicks and no orders, and what Search Query Performance shows beside the search term report where cx-amazon-sp-api is connected and the brand is registered. For reading search terms, harvesting them or adding negatives in a seller's ads."
 ---
 
 ## The report
@@ -32,7 +32,7 @@ description: "What shoppers' search terms and negatives look like in a seller's 
 - references/search-term-report.md: rows, columns, bulksheets.
 - references/negatives.md: levels, match types, writing, conflicts.
 - references/terms.md: thresholds, harvest, small counts.
-- ../ads-change/references/tests.md: Amazon's click and week figures.
+- references/search-query-performance.md: Search Query Performance, through cx-amazon-sp-api.
 - ../ads-structure-and-targets/references/structure.md: ad groups, per-ASIN structures.
 - ../ads-review/references/reports.md: report types, advertised product.
 - ../ads-review/references/metrics.md: metric definitions.

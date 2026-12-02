@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.6
+
+- `ads-search-terms` gains `references/search-query-performance.md`: what Search Query Performance shows that the search term report cannot, what it cannot show, and how the two are read together, where cx-amazon-sp-api is connected and the brand is registered (positions S25 to S28).
+- Sentences that restated a Brand Analytics report's own facts point to the amazon-sp-api skill's references/door.md instead. G22 no longer says the report gives the brand's figures, and gives Amazon's own words that it counts organic and Sponsored Products together.
+
 ## 0.1.5
 
 - The tile's mark on the Plugins page is the signed drawing.

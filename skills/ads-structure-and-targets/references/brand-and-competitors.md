@@ -23,7 +23,7 @@ Metric definitions are in ../ads-review/references/metrics.md.
 - Sponsored Brands v2's search-term share fields stop on 2026-11-10. (T31)
 - No API was found for the console's brand impression share dashboard. (T31)
 - None of Amazon's share metrics names a competitor. (T32)
-- Brand Analytics Top Search Terms names the three most-clicked products per term and needs Brand Registry. (T32)
+- Brand Analytics Top Search Terms names the three most-clicked products per term; who can get it is in the amazon-sp-api skill's references/door.md. (T32)
 - Branded-search metrics (searches for the brand after an ad interaction) exist for Sponsored Brands, display, TV and DSP but not Sponsored Products. (T42)
 - No Amazon field flags a search term as branded; keyword recommendations carry a `keywordTheme` label. (T42)
 

@@ -24,7 +24,7 @@ description: "How a seller's sponsored ads are built and what they target: Spons
 ## Brand and competitors
 
 - Any advertiser may target any brand's name or ASIN (Amazon's Protect and Conquest). (T35)
-- None of Amazon's share metrics names a competitor; Brand Analytics Top Search Terms names a term's three most-clicked products and needs Brand Registry. (T32)
+- None of Amazon's share metrics names a competitor; Brand Analytics Top Search Terms names a term's three most-clicked products. (T32)
 - No Amazon field flags a search term as branded. (T42)
 - Field experiments on search engines, not Amazon, found a brand's own ad on its query added little when no competitor advertised and more when competitors did. (T43)
 

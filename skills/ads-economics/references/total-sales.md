@@ -54,9 +54,7 @@
 - Every organic-rank series is a third-party sample (Helium 10, SmartScout, DataDive, Jungle Scout), none read validated against Amazon data. (G28)
 - BSR is relative to the category, and its mapping to quantity is modelled as a power law (Chevalier & Goolsbee's slope 0.9 to 1.3 on 2001 book data). (G28)
 - Keepa's `monthlySold` ("bought in past month") is a variation-specific floor bucket most ASINs lack, moving only at bucket boundaries. (G28)
-- Search Query Performance gives, per query, an ASIN's and the brand's impressions, clicks, cart adds and purchases on the search results page beside the query's totals and shares, by Sunday–Saturday week, month or quarter. (G22)
-- It is for brand-registered sellers with the Brand Analytics role, through SP-API with an `asin` list of at most 200 characters. (G22)
-- Neither Search Query Performance nor Search Catalog Performance has a field separating paid from organic, and Search Catalog Performance's impressions "include sponsored search results". (G22)
-- Trellis reads Search Query Performance's counts as organic and paid combined. (G22)
+- Search Query Performance's per-query search-funnel counts and shares, who can get them and what they count are in the amazon-sp-api skill's references/door.md; it has no field separating paid from organic. (G22)
+- ../../ads-search-terms/references/search-query-performance.md: Search Query Performance beside the search term report.
 - ../ads-review/references/reports.md: the ads reports.
 - The amazon-ads skill's references/door.md: how a report is asked for and landed.
