@@ -1,6 +1,6 @@
 {
   "name": "@comchatx/cx-sponsored-ads-playbook",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Traces why ad spend or sales moved, then judges each fix.",
   "license": "MIT",
   "author": "ComChatX",
@@ -100,22 +100,6 @@
         "why": {
           "en": "Adds Buy Box and rank history.",
           "zh": "用于看 Buy Box 和排名的历史。"
-        }
-      },
-      {
-        "on": "@comchatx/cx-schedule",
-        "need": "optional",
-        "why": {
-          "en": "Has cx review your ads on a schedule.",
-          "zh": "用于让 cx 按你定的时间复盘广告，比如每周一次。"
-        }
-      },
-      {
-        "on": "cx-amazon-seller",
-        "need": "optional",
-        "why": {
-          "en": "Tells cx from the start that you sell on Amazon.",
-          "zh": "用于让 cx 从第一条消息起就知道你在亚马逊开店。"
         }
       }
     ]

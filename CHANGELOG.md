@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7
+
+- `comchatx.builds` no longer lists `@comchatx/cx-schedule`, `cx-amazon-seller`: nothing in the package uses them.
+
 ## 0.1.6
 
 - `ads-search-terms` gains `references/search-query-performance.md`: what Search Query Performance shows that the search term report cannot, what it cannot show, and how the two are read together, where cx-amazon-sp-api is connected and the brand is registered (positions S25 to S28).

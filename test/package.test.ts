@@ -132,8 +132,6 @@ it("the Plugins page's field gives every skill its signed words in both language
     { on: "@comchatx/cx-amazon-ads", need: "required" },
     { on: "cx-amazon-sp-api", need: "optional", why: { en: "Sets your ads against your whole store.", zh: "用于把广告放到整个店铺里看。" } },
     { on: "cx-keepa", need: "optional", why: { en: "Adds Buy\u00a0Box and rank history.", zh: "用于看 Buy\u00a0Box 和排名的历史。" } },
-    { on: "@comchatx/cx-schedule", need: "optional", why: { en: "Has cx review your ads on a schedule.", zh: "用于让 cx 按你定的时间复盘广告，比如每周一次。" } },
-    { on: "cx-amazon-seller", need: "optional", why: { en: "Tells cx from the start that you sell on Amazon.", zh: "用于让 cx 从第一条消息起就知道你在亚马逊开店。" } },
   ]);
 });
 
