@@ -1,6 +1,6 @@
 # Amazon advertising playbook: research
 
-This directory is the research base for a skill pack that sits over `cx-amazon-ads`, ComChatX's open door to the Amazon Ads API (`cx raw amazon-ads`). The pack's name is not yet ruled; the candidates are below. Eighteen research files, each written by a research seat and then checked by a verifier seat, cover a senior Amazon advertising lead's work in three directories: the areas of the work itself (`areas/`), what lies past opening and tuning campaigns (`beyond/`, Jack's "more than running ads"), and how cx reaches, reads and judges an account through the door (`method/`). Every page was read on 2026-11-09. Sources rank in one order: Amazon's own pages, models and staff statements **[official]**, then named practitioners, vendors and trade press **[opinion]**, then published research **[research]**; a news report the vendor file keeps apart from opinion is tagged **[press]**. A **[seat]** line in a file is the writing seat's own reading; it is never a position here. What was kept out, by rule: no Ads API host (`advertising-api*.amazon.com`), no Login with Amazon (`api.amazon.com/auth`), no Amazon Ads MCP endpoint, no Selling Partner API host, no Seller Central help-hub `GetHelpTopic` content call and no page needing sign-in was called, and no seller's data appears anywhere in the files.
+This directory is the research base for a skill pack that sits over `cx-amazon-ads`, ComChatX's open door to the Amazon Ads API (`cx raw amazon-ads`). The pack's name is not yet ruled; the candidates are below. Eighteen research files, each written by a research seat and then checked by a verifier seat, cover a senior Amazon advertising lead's work in three directories: the areas of the work itself (`areas/`), what lies past opening and tuning campaigns (`beyond/`, the brief's "more than running ads"), and how cx reaches, reads and judges an account through the door (`method/`). Every page was read on 2026-11-09. Sources rank in one order: Amazon's own pages, models and staff statements **[official]**, then named practitioners, vendors and trade press **[opinion]**, then published research **[research]**; a news report the vendor file keeps apart from opinion is tagged **[press]**. A **[seat]** line in a file is the writing seat's own reading; it is never a position here. What was kept out, by rule: no Ads API host (`advertising-api*.amazon.com`), no Login with Amazon (`api.amazon.com/auth`), no Amazon Ads MCP endpoint, no Selling Partner API host, no Seller Central help-hub `GetHelpTopic` content call and no page needing sign-in was called, and no seller's data appears anywhere in the files.
 
 ## How to read this
 
@@ -89,7 +89,7 @@ One line each in `prompts/`. They overlap with the door's own three (`spend-this
 
 ## The package, and the positions that left with the split
 
-On 2026-11-10 Jack passed the 333 positions and named the package `@comchatx/cx-sponsored-ads-playbook`, the first of five ads playbooks. It holds the eight skills above and the seven templates; the report reader went to `cx-amazon-ads`, so R's facts live in `ads-review/references/reports.md` and the door's own skill says how a report is asked for and landed.
+On 2026-11-10 the 333 positions were passed and the package named `@comchatx/cx-sponsored-ads-playbook`, the first of five ads playbooks. It holds the eight skills above and the seven templates; the report reader went to `cx-amazon-ads`, so R's facts live in `ads-review/references/reports.md` and the door's own skill says how a report is asked for and landed.
 
 Ten positions left with the split and no skill of this package cites them: S16, E17, G13, G29, C11, M18 and R25 (AMC, to `cx-amc-playbook`); G24 (its Amazon Attribution clause to `cx-brand-measurement`, its Events API clause to `cx-dva-playbook`); P5 and P18 (Stores and the asset library, to `cx-brand-creative`). G10 enters without its last clause, on AMC's new-to-brand columns, which went to `cx-amc-playbook`. Their text below is unchanged. `test/citations.test.ts` holds this.
 
@@ -508,20 +508,20 @@ Each conflict below was found between files or between Amazon's own pages, recor
 
 ## Open questions
 
-### For Jack's word (Jack, or counsel through him)
+### For the office's word (the office, or counsel)
 
 1. **The package name.** `cx-ads-playbook` is recommended above; the alternatives are `cx-amazon-ads-playbook` and `cx-ppc-playbook`.
 2. **Stream v2.** Hourly data and Amazon's push feeds need an S3 bucket and SQS queue that belong to the application that first registers them, which for the door is ComChatX's client application, at most five per application. Whether ComChatX runs that infrastructure is a deployment ruling.
 3. **The MCP server and Amazon's skills.** Whether cx may call `advertising-ai*.amazon.com`, and whether it may fetch `GET /skills` on the Ads API origin and reuse what it returns, under Amazon's terms.
 4. **The Ads API Policies' eligibility line.** The Ads API is "made available only to companies that do not operate a significant ecommerce business, a demand-side ad platform, or an ad network". Whether ComChatX's client application stands under that line is counsel's.
 5. **Combining data.** The Partner Network Policies forbid combining Amazon data with other third-party sources without Amazon's written approval. Several positions (G20, G23, A11) set Ads data beside SP-API data for one seller. Whether that join on the seller's own box is "combining" under the policy is counsel's.
-6. **One client id, many sellers.** The licence keeps confidential information to the participant it relates to; ComChatX's single client id serves many sellers, and Reporting v1 limits may be shared across them (R9). Both the legal reading and whether a second client id or quota plan is wanted are Jack's.
+6. **One client id, many sellers.** The licence keeps confidential information to the participant it relates to; ComChatX's single client id serves many sellers, and Reporting v1 limits may be shared across them (R9). Both the legal reading and whether a second client id or quota plan is wanted are the office's.
 7. **Credentials.** Policy 5.1 forbids collecting or storing end users' authentication credentials; the door has the seller save a refresh token in the plugin's settings. Whether a token issued to the application by the seller's own consent is such a credential is counsel's.
-8. **Landed data.** The Ads API Data Protection Policy page could not be read (a JavaScript shell); the SP-API policy requires incident notice within 24 hours, deletion within 30 days of a trigger and origin-tagged storage. What retention, encryption and deletion rules apply to reports landed by the script is Jack's.
+8. **Landed data.** The Ads API Data Protection Policy page could not be read (a JavaScript shell); the SP-API policy requires incident notice within 24 hours, deletion within 30 days of a trigger and origin-tagged storage. What retention, encryption and deletion rules apply to reports landed by the script is the office's.
 9. **Disclosure of AI.** The SP-API Acceptable Use Policy requires providers to be explicit about calculations and the use of AI, their accuracy and freshness. How cx's outputs meet it, where SP-API data is involved, is counsel's.
-10. **AMC and Brand Analytics.** AMC needs its terms accepted once per region in its own interface; Brand Analytics data (SQP, Top Search Terms) carries its own terms and role. Whether the pack reads them, and keeps their results on the box, is Jack's.
-11. **Trademark law.** The pages read cover US case law and one EU study; whether the conquesting positions (T35, T45) need a counsel line for other jurisdictions is Jack's.
-12. **SP-API for a vendor.** Every vendor retail-analytics read (Vendor Sales, Traffic, Inventory, Forecasting and Net PPM reports, Data Kiosk, the Vendor Orders API, the promotion and coupon reports, Brand Analytics) sits on SP-API hosts under a vendor authorisation, outside the door. Whether cx reaches them is Jack's (gap 17 below).
+10. **AMC and Brand Analytics.** AMC needs its terms accepted once per region in its own interface; Brand Analytics data (SQP, Top Search Terms) carries its own terms and role. Whether the pack reads them, and keeps their results on the box, is the office's.
+11. **Trademark law.** The pages read cover US case law and one EU study; whether the conquesting positions (T35, T45) need a counsel line for other jurisdictions is the office's.
+12. **SP-API for a vendor.** Every vendor retail-analytics read (Vendor Sales, Traffic, Inventory, Forecasting and Net PPM reports, Data Kiosk, the Vendor Orders API, the promotion and coupon reports, Brand Analytics) sits on SP-API hosts under a vendor authorisation, outside the door. Whether cx reaches them is the office's (gap 17 below).
 
 ### For the first run on a real account
 
@@ -579,7 +579,7 @@ Read against that package's `SKILL.md` and `references/door.md` (whose Amazon gu
 13. **Test accounts and AMC.** Test accounts need a separate scope and have no seller type; AMC needs its own headers and a per-region terms step in its interface.
 14. **Unlisted models.** Targetable Entities, AMC Administration and `SponsoredBrands_prod_3p.json` are served but absent from `contracts.json`, so a reader mapping the surface from the index misses them.
 15. **The door's own prompts.** `spend-this-week`, `wasted-keywords` and `out-of-budget` rest on Reporting v3, which stops on 2027-06-30.
-16. **Terms under one client id.** The licence, the Ads API Policies and the Partner Network Policies bind the client application the door calls under; `door.md` says nothing of what is done with landed data afterwards (see the open questions for Jack).
+16. **Terms under one client id.** The licence, the Ads API Policies and the Partner Network Policies bind the client application the door calls under; `door.md` says nothing of what is done with landed data afterwards (see the open questions for the office).
 17. **SP-API for vendors.** The door reaches Ads API origins only and names no SP-API route, so a vendor's retail-analytics reads (Vendor Sales, Traffic, Inventory, Forecasting and Net PPM reports, Data Kiosk `analytics_vendorAnalytics_2024_09_30`, the Vendor Orders API, the promotion and coupon reports, Brand Analytics and their notifications) are outside it, and the Eligibility read on a vendor's ASINs, a `POST`, passes the gate as a change (item 4).
 
 ## Pages read
