@@ -68,7 +68,7 @@ it("the package carries no dependency, no install script and no extension", () =
   expect(readdirSync(ROOT)).not.toContain("extensions");
 });
 
-/** The words Jack signed on 2026-11-11 for the Plugins page: the card's line, each template's and each skill's. */
+/** The words signed on 2026-11-11 for the Plugins page: the card's line, each template's and each skill's. */
 const LINE = { en: "Traces why ad spend or sales moved, then judges each fix.", zh: "查出广告花费和销量变化的原因，改后判断是否见效。" } as const;
 const SKILL_WORDS = {
   "ads-review": { zh: "分析广告表现，以及花费和销量变化的原因。", en: "How your ads perform, and why spend or sales moved." },
